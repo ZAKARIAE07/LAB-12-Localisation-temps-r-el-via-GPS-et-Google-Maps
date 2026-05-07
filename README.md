@@ -42,3 +42,5 @@ Pour que la carte s'affiche, vous devez configurer votre clé API dans la Google
 - **Erreur SQL 1064** : Les noms de table `position` et de colonne `date` sont des mots réservés. Ils sont protégés dans le code PHP par des backticks (`` ` ``).
 - **Carte vide (grise)** : Vérifiez que l'empreinte SHA-1 est correctement enregistrée et que la clé API possède les restrictions pour Android.
 - **Erreur 500** : Vérifiez que les scripts PHP sur votre serveur `htdocs` sont bien à jour avec les dernières modifications.
+
+<img width="909" height="411" alt="1" src="https://github.com/user-attachments/assets/6a88f9c6-8668-485d-8db1-d54c1179b7c7" />
